@@ -18,3 +18,5 @@ I'm building this space to share projects, practical exercises and notes as I le
 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/ulvi-hashimov/)
+
+Email: [ulvi.hasimov@gmail.com](mailto:ulvi.hasimov@gmail.com)
